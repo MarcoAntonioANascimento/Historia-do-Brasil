@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;1,400&display=swap');
+
+:root {
+    --verde-brasil: #1A4D2E;
+    --dourado: #D4AF37;
+    --azul-brasil: #1E3A8A;
+    --cinza-claro: #F5F5F5;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #ffffff;
+    color: #222;
+}
+
+header {
+    background-color: #ffffff;
+}
+
+section {
+    padding-bottom: 5rem;
+}
+
+.nav-link {
+    color: var(--verde-brasil);
+    font-weight: 600;
+}
+
+.inicio-fundo {
+    background-image: url('img/mapa-antigo.jpg'); /* coloque uma textura histórica */
+    background-size: cover;
+    background-position: center;
+    border-radius: 80px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 45rem;
+    height: auto;
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.botao-inicio {
+    background-color: var(--dourado);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    align-content: center;
+    color: #000;
+    font-weight: 600;
+}
+
+.display-4 {
+    text-shadow: -4px 4px var(--azul-brasil);
+}
+
+/* Seção História */
+#historia {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    background: url('img/brasão.png') top right no-repeat,
+        url('img/brasão-antigo.png') bottom left no-repeat;
+    background-size: 150px 150px;
+}
+
+#historia .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+h2 {
+    font-family: 'Lora', serif;
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--verde-brasil);
+}
+
+/* Galeria */
+#galeria {
+    background-color: var(--cinza-claro);
+}
+
+.fundo-galeria {
+    background: url('img/decoracao-historica.png') bottom right no-repeat;
+    background-size: 150px 150px;
+}
+
+/* Contato */
+#contato {
+    background-image: url('img/papel-antigo.jpg'); /* textura estilo pergaminho */
+    background-size: cover;
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+}
+
+.formulario button {
+    background-color: var(--verde-brasil);
+    border: none;
+    font-weight: bold;
+    color: #fff;
+}
+
+.form-control {
+    background-color: #F1F1F1;
+}
+
+/* Acessibilidade */
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+    background-color: var(--azul-brasil);
+    border: none;
+}
+
+.apresenta-lista {
+    display: none;
+}
